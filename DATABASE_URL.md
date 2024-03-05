@@ -1,12 +1,12 @@
 DATABASE_URL
 
-##1 [cockroachlabs.com](cockroachlabs.com)
+## 1 [cockroachlabs.com](cockroachlabs.com)
 
 1.Create an account.SignUp
 
 2.Create Cluster Copy General Connection String (replace '' with your database password)
 
-##2 [render.com](render.com)
+## 2 [render.com](render.com)
 1.Create an account [https://dashboard.render.com/register?next=/](https://dashboard.render.com/register?next=/) Click New, select PostgreSQL, 
 
 2.Enter Name and click Create Database
