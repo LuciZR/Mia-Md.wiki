@@ -1,8 +1,11 @@
 DATABASE_URL
 
 1~ [cockroachlabs.com](cockroachlabs.com)
+
 1.Create an account. 
+
 2.SignUp
+
 3.Create Cluster Copy General Connection String (replace '' with your database password)
 
 2~ [render.com](render.com)
