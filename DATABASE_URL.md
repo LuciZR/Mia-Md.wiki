@@ -1,20 +1,14 @@
 DATABASE_URL
 
-1. [cockroachlabs.com](cockroachlabs.com)
-Create an account. SignUp
-Create Cluster
-Copy General Connection String (replace '' with your database password)
-2. [render.com](render.com)
-Create an account [https://dashboard.render.com/register?next=/](https://dashboard.render.com/register?next=/)
+1~ [cockroachlabs.com](cockroachlabs.com)
+1.Create an account. 
+2.SignUp
+3.Create Cluster Copy General Connection String (replace '' with your database password)
 
-Click New, select PostgreSQL, Enter Name and click Create Database
+2~ [render.com](render.com)
+1.Create an account [https://dashboard.render.com/register?next=/](https://dashboard.render.com/register?next=/) Click New, select PostgreSQL, 
 
-Copy External Database URL
+2.Enter Name and click Create Database
 
-
-3. [supabase.com](supabase.com)
-Create an account and Verify it. signUp
-Click new Project, Enter Name and Password (note this password)
-Open the Project, Open settings, open Database, Cope "Connection string" and replace [YOUR-PASSWORD] with password from step 2
-Change "Pool Mode" to Session. The replaced Connection string as DATABASE_URL
-The copied URL is DATABASEURL. That You have enter as DATABASE_URL while deploying...
+3.Copy External Database URL
+![](https://i.imgur.com/yUCta90.jpeg)
